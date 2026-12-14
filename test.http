@@ -1,0 +1,9 @@
+GET http://localhost:8080/api/tickets
+
+
+##
+GET http://localhost:8080/api/utilisateurs
+
+##
+
+GET http://localhost:8080/api/commentaires
